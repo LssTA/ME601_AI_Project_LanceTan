@@ -1,7 +1,7 @@
 # ME 601 Final Project — Wheel-Legged Robot Fall Recovery
 
 
-The MuJoCo simulation tested 1,200 designs at ten torque limits for each fall direction. The robot recovered more often from forward falls (52.7%) than backward falls (25.0%). [Kriging gave the best predictions](media/validation.png) on the 200 validation designs (R² = 0.539).
+The MuJoCo simulation tested 1,200 designs at ten torque limits for each fall direction. The robot recovered more often from forward falls (52.7%) than backward falls (25.0%). Kriging gave the best [predictions](media/validation.png) on the 200 validation designs (R² = 0.539).
 
 | Forward fall | Backward fall |
 | --- | --- |
